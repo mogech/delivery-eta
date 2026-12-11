@@ -1,0 +1,13 @@
+{
+  "seed": 2026,
+  "files": {
+    "orders.csv": {
+      "rows": 16800,
+      "sha256": "4fc69521df5e68d11650429bdebc524285363183dd5d52a134f7be23fd7f67a8"
+    },
+    "warehouse.csv": {
+      "rows": 2248,
+      "sha256": "913aa22807ddbb34088ae0287b30171c1628d2d130c4f05771959ca0b0938b4c"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "code_sha256": "d90c40a6d6554df3d0d81dd5cf9fc4c405f772fd6a02a910a13650467c0419d5",
+  "config_sha256": "49cbb302eb68e7f957bf8831120fc5cccb2500787dd25b42953c2d30f1cb5160",
+  "python": "3.9.13",
+  "seed": 2026,
+  "generation_and_read_seconds": 0.24343510000000002,
+  "offline_pipeline_seconds": 0.25079179999999995,
+  "end_to_end_seconds": 63.0020036,
+  "active_model": "v2-compiled"
+}

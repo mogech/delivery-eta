@@ -1,0 +1,27 @@
+{
+  "contract": {
+    "request_schema": "eta-request-v1",
+    "warehouse_schema": "warehouse-events-v1",
+    "features": [
+      "distance_km",
+      "warehouse_load",
+      "rain"
+    ],
+    "request_fields": [
+      "order_id",
+      "customer_id",
+      "warehouse_id",
+      "event_at",
+      "received_at",
+      "decision_at",
+      "distance_km",
+      "weather"
+    ],
+    "cutoff_policy": "order and warehouse event/arrival at or before decision"
+  },
+  "policy": {
+    "feature_timeout_ms": 25,
+    "feature_max_age_hours": 6,
+    "p95_budget_ms": 100
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "seed": 2026,
+  "start_utc": "2026-01-01T00:00:00+00:00",
+  "orders_per_day": 240,
+  "customers_per_group": 160,
+  "warehouse_count": 4,
+  "warehouse_period_hours": 3,
+  "warehouse_load_uniform": [0.0, 1.0],
+  "warehouse_ingest_delay_max_seconds": 1200,
+  "distance_uniform_km": [0.0, 1000.0],
+  "rain_probability": 0.25,
+  "order_ingest_delay_max_seconds": 180,
+  "target": {
+    "intercept_hours": 12,
+    "distance_coefficient": 0.04,
+    "load_coefficient": 18,
+    "rain_hours": 6,
+    "noise_sigma_hours": 3,
+    "clip_hours": [1, 168],
+    "label_ingest_delay_max_seconds": 3600,
+    "report_safety_hours": 169
+  },
+  "periods_days": {
+    "train": [0, 28],
+    "selection": [28, 35],
+    "calibration": [35, 42],
+    "test": [42, 56],
+    "replay": [56, 70],
+    "refresh_train": [56, 63],
+    "refresh_calibration": [63, 66],
+    "refresh_gate": [66, 70]
+  },
+  "evaluation": {
+    "far_km": 750,
+    "bootstrap_repetitions": 3000,
+    "quadratic_minimum_gain_hours": 0.05,
+    "quadratic_ridge_per_order": 0.0001,
+    "interval_coverage": 0.9,
+    "refresh_max_mae_regression_hours": 0.1,
+    "refresh_max_underestimate_regression_hours": 0.1,
+    "refresh_min_interval_coverage": 0.85,
+    "refresh_max_interval_width_hours": 16,
+    "refresh_max_far_mae_regression_hours": 0.2
+  },
+  "service": {
+    "feature_timeout_ms": 25,
+    "feature_max_age_hours": 6,
+    "p95_budget_ms": 100
+  },
+  "load": {
+    "requests_per_second": 20,
+    "workers": 4,
+    "warmup": 25,
+    "repetitions": 3,
+    "requests_per_repeat": 120,
+    "refresh_repetitions": 2,
+    "optimization_max_http_p95_regression_ms": 5,
+    "optimization_max_prediction_difference_hours": 1e-10
+  },
+  "release": {
+    "canary_fraction": 0.25,
+    "assignment_salt": "delivery-eta-v2",
+    "error_fraction_limit": 0.01,
+    "missing_fraction_limit": 0.01,
+    "minimum_candidate_requests": 30,
+    "consecutive_windows": 2,
+    "fault_replay_days": [3, 4],
+    "restart_shadow_replay_day": 8,
+    "drift_start_replay_day": 6,
+    "drift_distance_uniform_km": [650.0, 1000.0],
+    "distance_psi_edges": [250, 500, 750],
+    "distance_psi_limit": 0.25,
+    "distance_psi_pseudocount": 0.5
+  }
+}

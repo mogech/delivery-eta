@@ -1,0 +1,12 @@
+{
+  "format": "compiled",
+  "kind": "median",
+  "clip_hours": [
+    1,
+    168
+  ],
+  "radius_hours": 21.156842000000005,
+  "weights": [
+    42.100547
+  ]
+}

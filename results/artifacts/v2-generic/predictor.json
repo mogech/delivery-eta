@@ -1,0 +1,38 @@
+{
+  "format": "generic",
+  "kind": "linear",
+  "clip_hours": [
+    1,
+    168
+  ],
+  "radius_hours": 5.40168658889003,
+  "scales": {
+    "distance_km": 0.001,
+    "warehouse_load": 1.0,
+    "rain": 1.0
+  },
+  "terms": [
+    {
+      "factors": [],
+      "weight": 12.43199648606863
+    },
+    {
+      "factors": [
+        "distance_km"
+      ],
+      "weight": 40.04712272078004
+    },
+    {
+      "factors": [
+        "warehouse_load"
+      ],
+      "weight": 17.067805434031655
+    },
+    {
+      "factors": [
+        "rain"
+      ],
+      "weight": 5.964186582284846
+    }
+  ]
+}

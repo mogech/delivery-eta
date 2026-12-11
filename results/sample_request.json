@@ -1,0 +1,10 @@
+{
+  "order_id": "d42-000",
+  "customer_id": "test-103",
+  "warehouse_id": "wh-1",
+  "event_at": 1770854229,
+  "received_at": 1770854318,
+  "decision_at": 1770854411,
+  "distance_km": 497.3635,
+  "weather": "rain"
+}

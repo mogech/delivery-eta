@@ -1,0 +1,42 @@
+{
+  "version": "v3-refresh",
+  "code_sha256": "d90c40a6d6554df3d0d81dd5cf9fc4c405f772fd6a02a910a13650467c0419d5",
+  "model_kind": "linear",
+  "model_format": "compiled",
+  "data": {
+    "file": "../../data/warehouse.csv",
+    "sha256": "913aa22807ddbb34088ae0287b30171c1628d2d130c4f05771959ca0b0938b4c"
+  },
+  "files": {
+    "predictor.json": "273848d226b8e303636f8e932e0551fa212b69126cad31bba1afe991e3de4c0a",
+    "transform.json": "eb142e219d0ef4ec388a0b79958debefea075a78f2050ef1341d932657309855"
+  },
+  "fit": {
+    "train_features_sha256": "fdb0abccbc453fe590eec0202d2e70ab390271a0c61c27c2a24455c3668522b3",
+    "train_n": 7975,
+    "recent_train_period": {
+      "begin_utc_inclusive": "2026-02-26 00:00:00Z",
+      "end_utc_exclusive": "2026-03-05 00:00:00Z",
+      "label_freeze_utc": "2026-03-19 01:00:00Z",
+      "total": 1680,
+      "immature": 0,
+      "unavailable": 0,
+      "invalid_order_clock": 0,
+      "usable": 1680,
+      "customer_groups": 160,
+      "order_ids_sha256": "7479fb01786559c73709c0d5cb806d7f53bf71667ffe5060c5cca9938e052633"
+    },
+    "calibration_period": {
+      "begin_utc_inclusive": "2026-03-05 00:00:00Z",
+      "end_utc_exclusive": "2026-03-08 00:00:00Z",
+      "label_freeze_utc": "2026-03-19 01:00:00Z",
+      "total": 720,
+      "immature": 0,
+      "unavailable": 0,
+      "invalid_order_clock": 0,
+      "usable": 720,
+      "customer_groups": 159,
+      "order_ids_sha256": "33fb44c141f44b22ca7103b2013de63911770f2c438c1dce51b41768f9ea4fe4"
+    }
+  }
+}
